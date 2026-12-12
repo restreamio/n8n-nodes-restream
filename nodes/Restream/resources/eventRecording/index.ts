@@ -29,6 +29,28 @@ export const eventRecordingDescription: INodeProperties[] = [
 				},
 			},
 			{
+				name: 'Get Transcriptions',
+				value: 'getTranscriptions',
+				action: 'Get transcriptions for an event',
+				description: 'Get transcription statuses and available download URLs for event recordings',
+				routing: {
+					request: {
+						method: 'GET',
+						url: '=/v2/user/events/{{$parameter.eventId}}/recordings/transcriptions',
+					},
+					output: {
+						postReceive: [
+							{
+								type: 'rootProperty',
+								properties: {
+									property: 'transcriptions',
+								},
+							},
+						],
+					},
+				},
+			},
+			{
 				name: 'Get Download URL',
 				value: 'getDownloadUrl',
 				action: 'Get a download URL for a recording',

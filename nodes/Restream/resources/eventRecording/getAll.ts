@@ -1,7 +1,7 @@
 import type { INodeProperties } from 'n8n-workflow';
 
-const showOnlyForEventRecordingGetAll = {
-	operation: ['getAll'],
+const showForRecordingLists = {
+	operation: ['getAll', 'getTranscriptions'],
 	resource: ['eventRecording'],
 };
 
@@ -13,8 +13,8 @@ export const eventRecordingGetAllDescription: INodeProperties[] = [
 		default: '',
 		required: true,
 		displayOptions: {
-			show: showOnlyForEventRecordingGetAll,
+			show: showForRecordingLists,
 		},
-		description: 'The UUID of the event to get recordings for',
+		description: 'The UUID of the event',
 	},
 ];

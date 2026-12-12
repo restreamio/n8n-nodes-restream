@@ -29,6 +29,7 @@ For more details, see the [installation guide](https://docs.n8n.io/integrations/
     - Get upcoming events
 - Event Recording
     - Get recordings for an event
+    - Get [transcriptions](https://developers.restream.io/events/events-recording-transcriptions) for an event, one item per recording transcription. Filter for `status` equal to `Completed` before using `downloadUrl`. The URL is `null` for other statuses.
     - Get a download URL for a recording
 - Clip Project
     - Get many clip projects
